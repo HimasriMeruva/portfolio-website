@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>
+    Himasri Meruva | Accessible Portfolio
+  </title>
+
+  <meta
+    name="description"
+    content="Accessible semantic portfolio website built using HTML5 and WCAG standards."
+  />
+
+  <meta
+    name="keywords"
+    content="Portfolio, HTML5, Accessibility, WCAG, Frontend Developer"
+  />
+
+  <meta
+    name="author"
+    content="Himasri Meruva"
+  />
+
+  <meta
+    name="theme-color"
+    content="#111827"
+  />
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  />
+
+</head>
+
+<body>
+
+  <!-- Skip Link -->
+  <a
+    href="#main-content"
+    class="skip-link"
+  >
+    Skip to Main Content
+  </a>
+
+  <!-- Header -->
+  <header role="banner">
+
+    <div class="container">
+
+      <h1>
+        Himasri Meruva
+      </h1>
+
+      <p class="subtitle">
+        Frontend Developer & Accessibility Enthusiast
+      </p>
+
+      <!-- Navigation -->
+      <nav
+        role="navigation"
+        aria-label="Primary Navigation"
+      >
+
+        <ul class="nav-menu">
+
+          <li>
+            <a
+              href="index.html"
+              aria-current="page"
+            >
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a href="about.html">
+              About
+            </a>
+          </li>
+
+          <li>
+            <a href="projects.html">
+              Projects
+            </a>
+          </li>
+
+          <li>
+            <a href="contact.html">
+              Contact
+            </a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+  <!-- Main -->
+  <main
+    id="main-content"
+    aria-label="Main Content"
+  >
+
+    <!-- Hero -->
+    <section
+      class="hero"
+      aria-labelledby="hero-heading"
+    >
+
+      <div class="container">
+
+        <h2 id="hero-heading">
+          Building Accessible Websites
+        </h2>
+
+        <p>
+          Passionate about semantic HTML5,
+          responsive design,
+          and accessibility.
+        </p>
+
+        <a
+          href="projects.html"
+          class="btn"
+        >
+          View Projects
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- Skills -->
+    <section
+      aria-labelledby="skills-heading"
+    >
+
+      <div class="container">
+
+        <h2 id="skills-heading">
+          Skills
+        </h2>
+
+        <div class="grid">
+
+          <article class="card">
+
+            <h3>Frontend</h3>
+
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>React</li>
+            </ul>
+
+          </article>
+
+          <article class="card">
+
+            <h3>Programming</h3>
+
+            <ul>
+              <li>Java</li>
+              <li>C++</li>
+              <li>SQL</li>
+            </ul>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer role="contentinfo">
+
+    <div class="container">
+
+      <p>
+        © 2026 Himasri Meruva Portfolio
+      </p>
+
+    </div>
+
+  </footer>
+
+</body>
+
+</html>
